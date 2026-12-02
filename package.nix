@@ -10,7 +10,7 @@
 }:
 buildNpmPackage (finalAttrs: {
   pname = "gemini-cli";
-  version = "0.71.1";
+  version = "0.72.0";
 
   src = fetchFromGitHub {
     owner = "google-gemini";
